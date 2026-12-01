@@ -121,6 +121,14 @@ A local Windows 11 desktop todo app (Python, Tkinter, SQLite) with lists, priori
 |---------|-------------|------|------|
 | v1.0.0 — Raw Generated | Desktop app produced by the BESSER Spec-Driven Agent from the request "I want a todo app as windows 11 app" and a 7-class domain model | [Repository](https://github.com/ArmenSl/todowindows) | |
 
+### Pockindle
+
+A personal finance web app that shows where your money stands today and where it is heading. It tracks multiple accounts (EUR, BRL, USD), account groups, fixed, variable and extraordinary income and expenses, recurring entries and transfers, then projects monthly cashflow and balances forward. The dashboard flags missing amounts, off-plan entries and upcoming low balances.
+
+| Version | Description | Link |Deployement URL|
+|---------|-------------|------|------|
+| v1.0.0 — Raw Generated | Full-stack app (React + Vite frontend, FastAPI/SQLAlchemy/SQLite backend) generated end to end through BESSER's agentic interface (Spec-Driven Agent on top of the FastAPI generator) from a B-UML domain model, then refined over several conversational iterations | [Repository](https://github.com/maurodlt/Pockindle) | |
+
 ---
 
 ## How to Add Your Tool
