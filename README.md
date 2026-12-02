@@ -129,6 +129,14 @@ A personal finance web app that shows where your money stands today and where it
 |---------|-------------|------|------|
 | v1.0.0 — Raw Generated | Full-stack app (React + Vite frontend, FastAPI/SQLAlchemy/SQLite backend) generated end to end through BESSER's agentic interface (Spec-Driven Agent on top of the FastAPI generator) from a B-UML domain model, then refined over several conversational iterations | [Repository](https://github.com/maurodlt/Pockindle) | |
 
+### Recommendations Tracker
+
+A web app to keep recommendations in one place, organised by type (books, articles, podcasts, places and more). It has a home page with a summary per category, the latest additions and a distribution chart, a table with category and status filters, and a form to add entries.  
+
+| Version | Description | Link |Deployement URL|
+|---------|-------------|------|------|
+| v1.0.0 — Raw Generated | Web app generated with the BESSER Spec-Driven Agent from a natural language description of the app's features | [Repository](https://github.com/DaoudiNadia/Recommendations-Tracker) | |
+
 ---
 
 ## How to Add Your Tool
