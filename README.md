@@ -137,6 +137,70 @@ A web app to keep recommendations in one place, organised by type (books, articl
 |---------|-------------|------|------|
 | v1.0.0 — Raw Generated | Web app generated with the BESSER Spec-Driven Agent from a natural language description of the app's features | [Repository](https://github.com/DaoudiNadia/Recommendations-Tracker) | |
 
+### New Year Resolution Tracker
+
+A web app to plan and follow New Year resolutions: resolutions grouped by category, sub-goals, recurring habits and progress entries, with each resolution's completion computed from the progress logged.
+
+| Version | Description | Link |Deployement URL|
+|---------|-------------|------|------|
+| v1.0.0 — Raw Generated | Web app (FastAPI backend, React front end) generated through BESSER's agentic interface with the WebAppGenerator from a class diagram and a GUI model | [Repository](https://github.com/FitashUlHaq/new_year_resolution_tracker) | |
+
+### Newton's Cartoon Lab
+
+A web app that plays a three-minute cartoon lesson teaching Newton's three laws of motion to secondary school students, with scenes, characters, subtitles, audio tracks and playback settings.
+
+| Version | Description | Link |Deployement URL|
+|---------|-------------|------|------|
+| v1.0.0 — Raw Generated | FastAPI backend generated from a B-UML class diagram and React + Vite front end, built through BESSER's agentic interface | [Repository](https://github.com/natarajan-chidambaram/TeachUsingAIVideo) | |
+
+### FOQUS — Free and Open QUiz System
+
+A quiz application that turns an uploaded JSON, Word or PDF file of multiple-choice questions into an interactive quiz, with quiz configuration (mode, difficulty, order, timer), a quiz session and a results screen.
+
+| Version | Description | Link |Deployement URL|
+|---------|-------------|------|------|
+| v1.0.0 — Raw Generated | Web app built through BESSER's agentic interface with the WebAppGenerator, refined over several conversational iterations | [Repository](https://github.com/natarajan-chidambaram/quizapplication) | |
+
+### Grand Hotel Bookings
+
+A hotel booking application: hotels, rooms, guests, bookings, payments, amenities and reviews.
+
+| Version | Description | Link |Deployement URL|
+|---------|-------------|------|------|
+| v1.0.0 — Raw Generated | FastAPI backend generated from a B-UML class diagram, with the front end written by BESSER's agentic interface | [Repository](https://github.com/ArmenSl/grand_hotel_bookings) | |
+
+### Library Loans
+
+A library application for books, members, librarians, loans and reservations. A member can have at most three loans not yet returned, and lending or returning a book updates its available copies.
+
+| Version | Description | Link |Deployement URL|
+|---------|-------------|------|------|
+| v1.0.0 — Generated and evolved | Web app generated with the WebAppGenerator through BESSER's agentic interface from a natural-language request, then evolved through three change requests: a book genre and a new Reservation class (both changed in the model and regenerated), and the loan limits (custom logic) | [Repository](https://github.com/ArmenSl/library_loans) | |
+
+### Clinic Appointments
+
+A clinic application for patients, doctors, staff, appointments and prescriptions, where a doctor cannot have two overlapping appointments.
+
+| Version | Description | Link |Deployement URL|
+|---------|-------------|------|------|
+| v1.0.0 — Generated and evolved | Web app generated with the WebAppGenerator through BESSER's agentic interface from a natural-language request, then evolved through three change requests: a new Prescription class and the removal of the patients' phone (both changed in the model and regenerated), and the overlap rule (custom logic) | [Repository](https://github.com/ArmenSl/clinic_appointments_v9) | |
+
+### Event Registration
+
+An event registration application for events, venues, organisers, participants and registrations, with ticket types, a capacity guard and a check-in action on the day of the event.
+
+| Version | Description | Link |Deployement URL|
+|---------|-------------|------|------|
+| v1.0.0 — Generated and evolved | Web app generated with the WebAppGenerator through BESSER's agentic interface from a natural-language request, then evolved through three change requests: a ticket type and the renaming of Attendee to Participant (both changed in the model and regenerated), and the capacity guard and check-in (custom logic) | [Repository](https://github.com/ArmenSl/event_registration) | |
+
+### Warehouse Stock
+
+A warehouse stock application for warehouses, products, suppliers and stock movements. Each movement updates the product's quantity, outgoing movements larger than the stock are refused, and a list shows the products to reorder.
+
+| Version | Description | Link |Deployement URL|
+|---------|-------------|------|------|
+| v1.0.0 — Generated and evolved | Web app generated with the WebAppGenerator through BESSER's agentic interface from a natural-language request, then evolved through three change requests: a new Supplier class and a movement reason (both changed in the model and regenerated), and the stock logic (custom logic) | [Repository](https://github.com/ArmenSl/warehouse_stock) | |
+
 ---
 
 ## How to Add Your Tool
