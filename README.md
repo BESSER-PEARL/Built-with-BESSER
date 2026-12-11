@@ -8,32 +8,32 @@ BESSER enables rapid development of full-stack applications through model-driven
 
 ## At a glance
 
-| Application | Category | What it is | Built with | Maturity | BESSER version | Built | Live demo |
-|-------------|----------|------------|------------|----------|----------------|-------|-----------|
-| [Warehouse Stock](#warehouse-stock) | Business & operations | Stock, suppliers and movements | Spec-Driven Agent | Evolved in BESSER | 9.0.0 (dev build) | Dec 2026 | |
-| [Event Registration](#event-registration) | Bookings & scheduling | Events, tickets and check-in | Spec-Driven Agent | Evolved in BESSER | 9.0.0 (dev build) | Dec 2026 | |
-| [Clinic Appointments](#clinic-appointments) | Bookings & scheduling | Appointments and prescriptions | Spec-Driven Agent | Evolved in BESSER | 9.0.0 (dev build) | Dec 2026 | |
-| [Library Loans](#library-loans) | Business & operations | Book loans and reservations | Spec-Driven Agent | Evolved in BESSER | 8.11.0 | Dec 2026 | |
-| [Pockindle](#pockindle) | Personal productivity | Personal finance and cashflow forecast | Spec-Driven Agent | Evolved in BESSER | 8.10.1 | Nov 2026 | |
-| [Newton's Cartoon Lab](#newtons-cartoon-lab) | Education & research | Cartoon physics lesson player | Spec-Driven Agent | Generated | 8.10.1 | Nov 2026 | |
-| [New Year Resolution Tracker](#new-year-resolution-tracker) | Personal productivity | Resolutions, habits and progress | Spec-Driven Agent | Generated | 8.10.1 | Nov 2026 | |
-| [Recommendations Tracker](#recommendations-tracker) | Personal productivity | Books, podcasts and places to try | Spec-Driven Agent | Generated | 8.10.1 | Nov 2026 | |
-| [FOQUS](#foqus) | Education & research | Quizzes from JSON, Word or PDF files | Spec-Driven Agent | Evolved in BESSER | 8.10.1 | Nov 2026 | |
-| [Grand Hotel Bookings](#grand-hotel-bookings) | Bookings & scheduling | Rooms, guests, bookings and payments | Spec-Driven Agent | Generated | 8.6.1 | Oct 2026 | |
-| [Win11 Todo](#win11-todo) | Personal productivity | Windows desktop todo app | Spec-Driven Agent | Generated | 8.6.1 | Oct 2026 | |
-| [Trade Lens](#trade-lens) | Data, analytics & AI | Trade dashboard with BAF agents and forecasts | Python code | Hand-extended | 8.1.0 (patched) | Oct 2026 | [Open](https://trade-lens.besser-pearl.org) |
-| [Taskflow](#taskflow) | Personal productivity | Todo lists with login and attachments | Spec-Driven Agent | Generated | not recorded | Sep 2026 | |
-| [Stock Market Analyser](#stock-market-analyser) | Data, analytics & AI | Stock prices and short-term forecast | not recorded | Generated | not recorded | Sep 2026 | |
-| [BESSER Website Chatbot](#besser-website-chatbot) | Conversational agents | RAG assistant for the BESSER website | Editor + generator | Hand-extended | not recorded | Aug 2026 | |
-| [DiscoStore](#discostore) | Business & operations | Music e-commerce store | Editor + generator | Generated | not recorded | May 2026 | [Open](https://discostore-frontend-b9354b.onrender.com/user) |
-| [H-Index Predictor](#h-index-predictor) | Data, analytics & AI | Neural-network H-Index forecast | Editor + generator | Hand-extended | not recorded | Apr 2026 | |
-| [Luxembourgish Leaderboard](#luxembourgish-leaderboard) | Data, analytics & AI | LLM benchmark on Luxembourgish exams | Editor + generator | Hand-extended | not recorded | Mar 2026 | [Open](https://leaderboard-letz.besser-pearl.org) |
-| [Luxembourg AI Factory Dashboard](#luxembourg-ai-factory-dashboard) | Data, analytics & AI | AI assessment dashboard (private) | not recorded | Hand-extended | not recorded | not recorded | |
-| [SkillMatcher](#skillmatcher) | Education & research | Match learners with teachers | Editor + generator | Generated | not recorded | Mar 2026 | [Open](https://skillset-matcher.onrender.com/home) |
-| [Publication Repository](#publication-repository) | Education & research | Research publications and citations | Editor + generator | Generated | not recorded | Mar 2026 | |
-| [NexaCRM](#nexacrm) | Business & operations | CRM with AI lead scoring | Editor + generator | Hand-extended | not recorded | Feb 2026 | [Open](https://nexacrm.besser-pearl.org/login) |
-| [ConferenceEventPlanner](#conferenceeventplanner) | Bookings & scheduling | Sessions, speakers and rooms | Editor + generator | Generated | not recorded | Feb 2026 | |
-| [Ask Safely](#ask-safely) | Conversational agents | Privacy-aware knowledge-graph Q&A | Python code (BAF) | Hand-extended | not recorded | Nov 2025 | |
+| Application | Category | What it is | Scope | Built with | Maturity | BESSER version | Built | Live demo |
+|-------------|----------|------------|-------|------------|----------|----------------|-------|-----------|
+| [Warehouse Stock](#warehouse-stock) | Business & operations | Stock, suppliers and movements | Backend · Front end · Custom logic | Spec-Driven Agent | Evolved in BESSER | 9.0.0 (dev build) | Dec 2026 | |
+| [Event Registration](#event-registration) | Bookings & scheduling | Events, tickets and check-in | Backend · Front end · Custom logic | Spec-Driven Agent | Evolved in BESSER | 9.0.0 (dev build) | Dec 2026 | |
+| [Clinic Appointments](#clinic-appointments) | Bookings & scheduling | Appointments and prescriptions | Backend · Front end · Custom logic | Spec-Driven Agent | Evolved in BESSER | 9.0.0 (dev build) | Dec 2026 | |
+| [Library Loans](#library-loans) | Business & operations | Book loans and reservations | Backend · Front end · Custom logic | Spec-Driven Agent | Evolved in BESSER | 8.11.0 | Dec 2026 | |
+| [Pockindle](#pockindle) | Personal productivity | Personal finance and cashflow forecast | Backend · Front end · Custom logic | Spec-Driven Agent | Evolved in BESSER | 8.10.1 | Nov 2026 | |
+| [Newton's Cartoon Lab](#newtons-cartoon-lab) | Education & research | Cartoon physics lesson player | Backend · Front end | Spec-Driven Agent | Generated | 8.10.1 | Nov 2026 | |
+| [New Year Resolution Tracker](#new-year-resolution-tracker) | Personal productivity | Resolutions, habits and progress | Backend · Front end · Custom logic | Spec-Driven Agent | Generated | 8.10.1 | Nov 2026 | |
+| [Recommendations Tracker](#recommendations-tracker) | Personal productivity | Books, podcasts and places to try | Backend · Front end | Spec-Driven Agent | Generated | 8.10.1 | Nov 2026 | |
+| [FOQUS](#foqus) | Education & research | Quizzes from JSON, Word or PDF files | Backend · Front end · Custom logic · AI agent | Spec-Driven Agent | Evolved in BESSER | 8.10.1 | Nov 2026 | |
+| [Grand Hotel Bookings](#grand-hotel-bookings) | Bookings & scheduling | Rooms, guests, bookings and payments | Backend · Front end | Spec-Driven Agent | Generated | 8.6.1 | Oct 2026 | |
+| [Win11 Todo](#win11-todo) | Personal productivity | Windows desktop todo app | Desktop | Spec-Driven Agent | Generated | 8.6.1 | Oct 2026 | |
+| [Trade Lens](#trade-lens) | Data, analytics & AI | Trade dashboard with BAF agents and forecasts | Backend · Front end · AI agent · ML model | Python code | Hand-extended | 8.1.0 (patched) | Oct 2026 | [Open](https://trade-lens.besser-pearl.org) |
+| [Taskflow](#taskflow) | Personal productivity | Todo lists with login and attachments | Backend · Front end · Auth | Spec-Driven Agent | Generated | not recorded | Sep 2026 | |
+| [Stock Market Analyser](#stock-market-analyser) | Data, analytics & AI | Stock prices and short-term forecast | Backend · Front end · Custom logic | not recorded | Generated | not recorded | Sep 2026 | |
+| [BESSER Website Chatbot](#besser-website-chatbot) | Conversational agents | RAG assistant for the BESSER website | AI agent | Editor + generator | Hand-extended | not recorded | Aug 2026 | |
+| [DiscoStore](#discostore) | Business & operations | Music e-commerce store | Backend · Front end | Editor + generator | Generated | not recorded | May 2026 | [Open](https://discostore-frontend-b9354b.onrender.com/user) |
+| [H-Index Predictor](#h-index-predictor) | Data, analytics & AI | Neural-network H-Index forecast | Backend · Front end · ML model | Editor + generator | Hand-extended | not recorded | Apr 2026 | |
+| [Luxembourgish Leaderboard](#luxembourgish-leaderboard) | Data, analytics & AI | LLM benchmark on Luxembourgish exams | Backend · Front end · AI agent | Editor + generator | Hand-extended | not recorded | Mar 2026 | [Open](https://leaderboard-letz.besser-pearl.org) |
+| [Luxembourg AI Factory Dashboard](#luxembourg-ai-factory-dashboard) | Data, analytics & AI | AI assessment dashboard (private) | Backend · Front end · Custom logic | not recorded | Hand-extended | not recorded | not recorded | |
+| [SkillMatcher](#skillmatcher) | Education & research | Match learners with teachers | Backend · Front end · Custom logic | Editor + generator | Generated | not recorded | Mar 2026 | [Open](https://skillset-matcher.onrender.com/home) |
+| [Publication Repository](#publication-repository) | Education & research | Research publications and citations | Backend · Front end · Custom logic | Editor + generator | Generated | not recorded | Mar 2026 | |
+| [NexaCRM](#nexacrm) | Business & operations | CRM with AI lead scoring | Backend · Front end · Auth · AI agent | Editor + generator | Hand-extended | not recorded | Feb 2026 | [Open](https://nexacrm.besser-pearl.org/login) |
+| [ConferenceEventPlanner](#conferenceeventplanner) | Bookings & scheduling | Sessions, speakers and rooms | Backend · Front end | Editor + generator | Generated | not recorded | Feb 2026 | |
+| [Ask Safely](#ask-safely) | Conversational agents | Privacy-aware knowledge-graph Q&A | AI agent | Python code (BAF) | Hand-extended | not recorded | Nov 2025 | |
 
 ### By category
 
@@ -45,6 +45,18 @@ BESSER enables rapid development of full-stack applications through model-driven
 - **Conversational agents:** [BESSER Website Chatbot](#besser-website-chatbot), [Ask Safely](#ask-safely)
 
 ### How to read the labels
+
+**Scope** says what the application contains, as a rough measure of its size and complexity (for the latest version):
+
+| Label | Meaning |
+|-------|---------|
+| Backend | API and database |
+| Front end | Web user interface |
+| Desktop | Desktop application |
+| Auth | User accounts and login |
+| Custom logic | Business rules or computations beyond create, read, update and delete |
+| AI agent | A conversational or LLM-driven agent |
+| ML model | A trained machine-learning model |
 
 **Built with** says how the application was made:
 
@@ -329,6 +341,7 @@ If you have built an application using BESSER and want it listed here:
 Please include:
 - **Name**, a one-line summary and a short description
 - **Category**: one of Business & operations, Bookings & scheduling, Personal productivity, Education & research, Data, analytics & AI, Conversational agents (or propose a new one)
+- **Scope**: which of Backend, Front end, Desktop, Auth, Custom logic, AI agent, ML model the app contains
 - **Built with**: Spec-Driven Agent, Editor + generator, or Python code (see [How to read the labels](#how-to-read-the-labels))
 - **Maturity** of each version: Generated, Evolved in BESSER, or Hand-extended
 - **BESSER version**: apps generated in the online editor record it in `BESSER_GENERATION.md`; otherwise use the version you installed (`pip show besser`)
